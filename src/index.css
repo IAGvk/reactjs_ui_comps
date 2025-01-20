@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Helvetica, Inter, Arial, sans-serif, system-ui, Avenir;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #000;
+  background-color: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+img {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+}
+
+input {
+  background-color: #FFFFFF;
+}
+.input-text {
+  @apply w-full rounded-lg border-[1.5px] py-2 px-3 text-black outline-none transition duration-300 focus:border-primary active:border-primary disabled:cursor-default disabled:bg-white 
+}
+.chip-wrap {
+  @apply inline-block w-max font-medium text-xs shadow-md leading-tight cursor-pointer rounded-full transition duration-150 ease-in-out
+  bg-gray-200 text-gray-800
+  hover:bg-opacity-85 hover:shadow-lg 
+  focus:bg-opacity-85 focus:shadow-lg focus:outline-none focus:ring-0
+  active:bg-opacity-95 active:shadow-lg 
+}
+
+.react-select__dropdown-indicator {
+  padding: 0 5px !important;
+  color: white !important;
+}
+.select-val .react-select__dropdown-indicator {
+  color: black !important;
+}
