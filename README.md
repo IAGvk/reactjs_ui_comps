@@ -6,7 +6,7 @@ ui-component-compilation
 ## Technologies
 
 - **Frontend**: React
-  - Node.js version: <= 18.18
+  - Node.js version: <= 20.18
 
   ## Installation
   
