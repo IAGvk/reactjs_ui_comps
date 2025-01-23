@@ -1,8 +1,41 @@
-# React + Vite
+# Project Title
+ui-component-compilation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Table of Contents
 
-Currently, two official plugins are available:
+## Technologies
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Frontend**: React
+  - Node.js version: <= 18.18
+
+  ## Installation
+  
+### Frontend Setup
+
+    Clone the repository:
+    npm install
+    npm run dev
+
+## Docker Setup
+
+### Build and Run with Docker Compose
+
+To build and run both the frontend and backend services using Docker Compose, follow these steps:
+
+1. **Ensure Docker and Docker Compose are installed** on your machine.
+
+2. **From the project root directory**, run the following command to build the images and start the containers:
+
+      ```bash
+      docker build -t frontend:latest .
+      docker run -idt -p 3000:3000 frontend:latest
+
+
+### Folder structure
+/project-root
+    |   |-- node_modules/
+    |   |-- src/
+    |   |-- public/
+    |   |-- package.json
+
+
